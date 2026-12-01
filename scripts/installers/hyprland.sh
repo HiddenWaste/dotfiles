@@ -7,7 +7,7 @@ set -euo pipefail
 
 sudo pacman -Syu --noconfirm # update pacman
 
-sudo pacman -S --needed --noconfirm hyprland hyprpaper hypridle hyprlock dunst rofi polkit-kde-agent grim slurp wl-clipboard jq otf-hermit-nerd 
+sudo pacman -S --needed --noconfirm hyprland hyprpaper hypridle hyprlock dunst rofi polkit-kde-agent grim slurp wl-clipboard jq otf-hermit-nerd nwg-displays
 
 # hyprland - wayland based tiling window manager
 #               (wayland is the compositor)
@@ -32,3 +32,5 @@ sudo pacman -S --needed --noconfirm hyprland hyprpaper hypridle hyprlock dunst r
 # jq - required for rofi to see dunst log history for relevant script(s)
 #
 # otf-hermit-nerd - nerd font! Needed for emoticons and such.  
+#
+# nwg-displays - a gui application for handling monitor placement
