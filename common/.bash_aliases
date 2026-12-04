@@ -5,10 +5,10 @@ alias v='vim'
 alias y='yay -Syu --needed --noconfirm'
 
 # docker stufs
-alias dls='sudo docker ps'
-alias dcu='sudo docker compose up -d'
-alias dcd='sudo docker compose down'
-alias dlg='sudo docker logs'
+alias dls='docker ps'
+alias dcu='docker compose up -d'
+alias dcd='docker compose down'
+alias dlg='docker logs'
 
 ############
 # LS STUFF #
