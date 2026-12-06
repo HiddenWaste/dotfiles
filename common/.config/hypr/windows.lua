@@ -57,16 +57,18 @@ hl.window_rule({
 
 -- Universal rule for all TUI pop-up applets
 hl.window_rule({
-    name = "tui-applets-base",
+    name = "tui-applets",
     match = {
         class = "^tui-.*",
     },
     float = true,
-    center = true,
-    size = { 850, 550 },
+    move = { "window_w * 5", "-(monitor_h / 1.5) - 17"}, -- position in top right of the screen
+    size = { 950, 650 },
     dim_around = true,        -- Dims the background slightly like a modal applet
     stay_focused = true,      -- Keeps focus locked until you quit the TUI
-    animation = "popin 80%",
+    -- animation = "popin 80%",
+    animation = hl.curve( "rubber", { type = "spring", mass = 1, stiffness = 70, damping = 10 } )
+    
 })
 
 -- Optional: Larger size override specifically for btop
