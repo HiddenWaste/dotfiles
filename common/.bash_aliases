@@ -1,6 +1,7 @@
 alias z='zellij'
 alias t='echo $(timedatectl status | grep "Local" | tail -c 13 | head -c 9)'
 alias h='history'
+alias hg='history | grep'
 alias v='vim'
 alias y='yay -Syu --needed --noconfirm'
 
