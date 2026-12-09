@@ -38,6 +38,7 @@ hl.bind("SUPER + SHIFT + h", hl.dsp.window.move({ direction = "left"}))
 hl.bind("SUPER + SHIFT + l", hl.dsp.window.move({ direction = "right"}))
 
 -- TUI APPLETS
+hl.bind("SUPER + SHIFT + slash", hl.dsp.exec_cmd("$HOME/.config/hypr/scripts/toggle_tui_window.sh tui-help $HOME/.config/hypr/scripts/cheatsheet.sh"))
 hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("$HOME/.config/hypr/scripts/toggle_tui_window.sh tui-wifi nmtui"))
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd("$HOME/.config/hypr/scripts/toggle_tui_window.sh tui-bt bluetui"))
 hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("$HOME/.config/hypr/scripts/toggle_tui_window.sh tui-monitor btop"))
