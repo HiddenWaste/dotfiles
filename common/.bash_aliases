@@ -1,4 +1,5 @@
 alias z='zellij'
+alias s='sudo'      # even three less characters is faster
 alias t='echo $(timedatectl status | grep "Local" | tail -c 13 | head -c 9)'
 alias h='history'
 alias hg='history | grep'
