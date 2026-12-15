@@ -60,6 +60,9 @@ fi
 
 cd "$DOTFILES_DIR/scripts/installers/"
 
+# folder to be used for syncthing
+sudo mkdir -p /sync && sudo chown -R 1000:1000 /sync
+
 # Execute each module in order
 SCRIPTS_DIR="$DOTFILES_DIR/scripts/installers"
 for mod in "${MODULES[@]}"; do
