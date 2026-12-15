@@ -1,7 +1,7 @@
 -- Create files separately and then require them
 require("autostart")
 require("monitors")
-local colors = require("MyColors")
+local colors = require("colors")
 require("windows")
 require("keybinds")
 require("cursor")
