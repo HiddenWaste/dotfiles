@@ -11,7 +11,7 @@ hl.bind(mainMod .. " + D", hl.dsp.exec_cmd('discord'))
 hl.bind("SUPER + TAB", hl.dsp.exec_cmd('rofi -show window'))
 hl.bind("SUPER + SPACE", hl.dsp.exec_cmd('rofi -show drun'))
 hl.bind("SUPER + ESCAPE", hl.dsp.exec_cmd('rofi -show scripts -modes "scripts:~/.config/rofi/scripts/.hub.sh"'))
-hl.bind("SUPER + S", hl.dsp.exec_cmd('rofi -show ssh'))
+-- hl.bind("SUPER + S", hl.dsp.exec_cmd('rofi -show ssh'))
 hl.bind("SUPER + E", hl.dsp.exec_cmd("bash $HOME/.config/rofi/scripts/unicode.sh >> /tmp/unicode.log 2>&1"))
 
 -- GENERAL UTILITY
