@@ -4,6 +4,7 @@ require("monitors")
 local colors = require("MyColors")
 require("windows")
 require("keybinds")
+require("cursor")
 
 ---------------------
 ---- MY PROGRAMS ----
@@ -18,10 +19,7 @@ local edit        = "vim"
 ---- ENVIRONMENT VARIABLES ----
 -------------------------------
 -- See https://wiki.hypr.land/Configuring/Advanced-and-Cool/Environment-variables/
-hl.env("XCURSOR_SIZE", "24")
-hl.env("HYPRCURSOR_SIZE", "24")
-
--- More dark mode configuration
+-- dark mode configuration
 hl.env("GTK_THEME","adw-gtk3-dark")
 hl.env("QT_QPA_PLATFORMTHEME", "qt6ct")
 

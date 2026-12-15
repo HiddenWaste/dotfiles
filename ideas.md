@@ -8,3 +8,5 @@ This file is to track and start outlines of ideas for overaching features I want
 
 ## Unknowns
 - Handle font differences for TUI apps across devices
+- what fonts I need in general
+- pagers or replacements for man/less?
