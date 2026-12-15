@@ -51,8 +51,8 @@ hl.env("QT_QPA_PLATFORMTHEME", "qt6ct")
 -- Refer to https://wiki.hypr.land/Configuring/Basics/Variables/
 hl.config({
     general = {
-        gaps_in  = 5,
-        gaps_out = 20,
+        gaps_in  = 5, -- window | window
+        gaps_out = 20, -- window | edge of screen
 
         border_size = colors.border_size,
 
@@ -66,19 +66,18 @@ hl.config({
 
         -- Please see https://wiki.hypr.land/Configuring/Advanced-and-Cool/Tearing/ before you turn this on
         allow_tearing = false,
-
         layout = "dwindle",
     },
 
     decoration = {
 
         -- corners of the windows
-        rounding       = 1,
-        rounding_power = 1,
+        rounding       = 20,
+        rounding_power = 6,
 
         -- Change transparency of focused and unfocused windows
         active_opacity   = 1.0,
-        inactive_opacity = 0.4, -- unfocused windows are transparent
+        inactive_opacity = 0.1, -- unfocused windows are transparent
 
         shadow = {
             enabled      = true,
@@ -188,7 +187,7 @@ hl.config({
         kb_layout  = "us",
         kb_variant = "",
         kb_model   = "",
-        kb_options = "caps:escape",
+        kb_options = "caps:escape", -- map caps lock to escape for vim
         kb_rules   = "",
 
         follow_mouse = 1,
@@ -211,5 +210,6 @@ hl.gesture({
 -- See https://wiki.hypr.land/Configuring/Advanced-and-Cool/Devices/ for more
 hl.device({
     name        = "epic-mouse-v1",
-    sensitivity = -0.5,
+    -- sensitivity = -0.5,
+    sensitivity = 1
 })
