@@ -16,7 +16,7 @@ MODULES=(
     "work-packages.sh"
     "dark-mode.sh"
     "shared-conf.sh"
-    "games.sh"
+    "fonts.sh"
 )
 
 # Order of installations
