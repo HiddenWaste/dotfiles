@@ -32,9 +32,17 @@ This file is to track and start outlines of ideas for overaching features I want
 - Bluetooth Connections
 - Make pop up window a bit prettier
 - More consistent WiFi connection notifications
+- Machines receive notifs from homelab
+- Initial simple configuration with different colors for certain sources
+    - gmail = red
+        - typically from kdeconnect
+        - would be amazing if I could get per account notifs
+    - discord = purple
+        - ignore from kde if open on pc, don't want to see it so many times
+    - battery = yellow
+- Maybe round the corners of the window and have it pop up top middle screen
 
 ## Unknowns
 - Handle font differences for TUI apps across devices
 - pagers or replacements for man/less?
-- could dunst on my machines receive notifications from a daemon on my homelab?
 - have a way for phone connection to my arch linux machines like phone link for windows?
