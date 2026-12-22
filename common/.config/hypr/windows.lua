@@ -67,7 +67,8 @@ hl.window_rule({
     dim_around = true,        -- Dims the background slightly like a modal applet
     stay_focused = true,      -- Keeps focus locked until you quit the TUI
     -- animation = "popin 80%",
-    animation = hl.curve( "rubber", { type = "spring", mass = 1, stiffness = 70, damping = 10 } )
+    animation = "slide top"
+    --animation = hl.curve( "rubber", { type = "spring", mass = 1, stiffness = 70, damping = 10 } )
     
 })
 
