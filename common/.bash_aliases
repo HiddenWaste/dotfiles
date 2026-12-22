@@ -8,6 +8,9 @@ alias y='yay -Syu --needed --noconfirm'
 
 alias inet='ip a | grep inet | head -n 3 | tail -n 1 | head -c 22 | tail -c 13'
 
+# Git
+alias ch='git diff -a | less -R'
+
 # docker stufs
 alias dls='docker ps'
 alias dcu='docker compose up -d'

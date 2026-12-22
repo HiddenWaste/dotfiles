@@ -4,6 +4,7 @@
     co = checkout
     br = branch
     ci = commit
+    ch = git diff -a
     
     # "Save points" - quickly stage everything and commit
     wip = !git add -A && git commit -m "WIP"
