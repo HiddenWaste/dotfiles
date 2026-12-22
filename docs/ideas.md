@@ -1,23 +1,24 @@
 # Ideas
 This file is to track and start outlines of ideas for overaching features I want to build or am currently working on.
 
-**Cheatsheet**
-- Find way to make the text fit perfectly in the window
-    - last character of longest line would be at edge
-
-**Tui-Applets**
-- Handle differring settings across machines
-- animation for these specifically? Maybe drop down from the top
-- one or two more applets?
-    - an applet to handle media playing?
-- 'ESC' can exit the applet(s)
-
+## App / Conf Specific
 **Starship**
 - Create a starship.toml for systems
 - at least git and cwd
 
 **fastfetch**
 - Handle the different themes for different systems to auto populate poke.txt
+
+## Overarching
+**Cheatsheet**
+- Find way to make the text fit perfectly in the window
+    - last character of longest line would be at edge
+
+**Tui-Applets**
+- Handle differring settings across machines
+- one or two more applets?
+    - an applet to handle media playing?
+- 'ESC' can exit the applet(s)
 
 **Themes**
 - Have a place where a script can curl for a given wallpaper

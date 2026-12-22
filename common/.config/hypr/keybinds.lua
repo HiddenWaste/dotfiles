@@ -45,6 +45,7 @@ hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("$HOME/.config/hypr/scripts/toggle_tu
 hl.bind(mainMod .. " + A", hl.dsp.exec_cmd("$HOME/.config/hypr/scripts/toggle_tui_window.sh tui-audio pulsemixer"))
 hl.bind(mainMod .. " + T", hl.dsp.exec_cmd("$HOME/.config/hypr/scripts/toggle_tui_window.sh tui-translate $HOME/.config/hypr/scripts/translate.sh"))
 hl.bind("SUPER + SHIFT + T", hl.dsp.exec_cmd("$HOME/.config/hypr/scripts/toggle_tui_window.sh tui-translate $HOME/.config/hypr/scripts/translate.sh --sel"))
+hl.bind("SUPER + Y", hl.dsp.exec_cmd("$HOME/.config/hypr/scripts/toggle_tui_window.sh tui-files yazi"))
 
 -- Switch workspaces with mainMod + [0-9]
 -- Move active window to a workspace with mainMod + SHIFT + [0-9]
