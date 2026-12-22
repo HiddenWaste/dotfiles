@@ -1,6 +1,6 @@
 syntax on " syntax for code 
-" set number " enable line numbers (top to bottom of file)
-set relativenumber " line numbers from cursor point
+set number " enable line numbers (top to bottom of file)
+" set relativenumber " line numbers from cursor point
 set mouse=a " allow usage of the mouse to move and select
 set tabstop=4 " space tabs use
 set expandtab " auto indentation in functions and such
