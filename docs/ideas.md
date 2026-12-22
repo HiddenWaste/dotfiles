@@ -10,6 +10,10 @@ This file is to track and start outlines of ideas for overaching features I want
 - Handle the different themes for different systems to auto populate poke.txt
 
 ## Overarching
+- get a login screen, would prefer..
+    - very minimal
+    - perhaps a fancy 8bit terminal prompt with the necessaries (user, if password was right or wrong, DE, etc.
+    - will outline idea later for a prompt
 **Cheatsheet**
 - Find way to make the text fit perfectly in the window
     - last character of longest line would be at edge
@@ -41,8 +45,13 @@ This file is to track and start outlines of ideas for overaching features I want
         - ignore from kde if open on pc, don't want to see it so many times
     - battery = yellow
 - Maybe round the corners of the window and have it pop up top middle screen
+- Match background in some way?
+    - find similar background for phone
+
+## KDE-Connect
+- Monitor for dark mode fix
+- 
 
 ## Unknowns
+- pros / cons of running dunst as a dbus service rather than at startup through hyprland exec-once
 - Handle font differences for TUI apps across devices
-- pagers or replacements for man/less?
-- have a way for phone connection to my arch linux machines like phone link for windows?

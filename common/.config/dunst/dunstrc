@@ -1,0 +1,35 @@
+[global]
+    monitor = 1
+    width = (150, 1250)
+    height = (150, 1250)
+    offset = (17,26)
+    padding = 15
+    transparency = 35
+    horizontal_padding = 25
+    gap_size = 3
+    font = "Monospace 30"
+    origin = top-center
+    transparency = 35
+    frame_width = 4
+    frame_color="#3584E4"
+    background="#3584E44A"
+    corner_radius = 5
+    min_icon_size = 32
+    max_icon_size = 64
+    timeout = 3
+
+[gmail]
+    appname = "KDE Connect"
+    summary = "Gmail"
+    background = "#5c1a1a"
+    frame_color = "#ff5555"
+    format = "<span size='small'><b>%s</b>\n%b</span>"
+    max_icon_size = 32
+    timeout = 7
+
+[discord]
+    appname = "discord"
+    background = "#2d1b4e"
+    frame_color = "#a970ff"
+    format = "<span size='x-large'><b>%s</b>\n%b</span>"
+    min_icon_size = 96
